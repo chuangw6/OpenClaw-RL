@@ -208,6 +208,9 @@ class _BaseServer:
             body = await request.json()
             session_id = x_session_id or body.get("session_id") or "unknown"
             turn_type = (x_turn_type or body.get("turn_type") or "side").strip().lower()
+            print(f"[Proxy Debug] Received X-Turn-Type header: {x_turn_type}")
+            print(f"[Proxy Debug] Received body turn_type: {body.get('turn_type')}")
+            print(f"[Proxy Debug] Resolved turn_type: {turn_type}")
             session_done = (
                 (x_session_done and x_session_done.strip().lower() in {"1", "true", "yes", "on"})
                 or str(body.get("session_done", "")).strip().lower() in {"1", "true", "yes", "on"}

@@ -257,7 +257,7 @@ tokenizers==0.22.2
 toml==0.10.2
 torch==2.9.1
 torch_c_dlpack_ext==0.1.5
-torch_memory_saver @ git+https://github.com/fzyzcjy/torch_memory_saver.git@dc6876905830430b5054325fa4211ff302169c6b
+# torch_memory_saver @ git+https://github.com/fzyzcjy/torch_memory_saver.git@dc6876905830430b5054325fa4211ff302169c6b
 torchao==0.9.0
 torchaudio==2.9.1
 torchcodec==0.8.0
